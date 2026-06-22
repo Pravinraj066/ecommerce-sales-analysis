@@ -1,5 +1,10 @@
 # ecommerce-sales-analysis
 E-Commerce Sales Analysis using Python, MySQL, and Power BI. Includes data cleaning, EDA, SQL business analysis, and an interactive dashboard for sales, customer, product, and regional insights.
+
+## Dashboard Preview
+
+![Dashboard Page 1](dashboard_page1.png)
+
 ## Tools Used
 
 - Python (Pandas, Matplotlib)
@@ -70,12 +75,3 @@ E-Commerce Sales Analysis using Python, MySQL, and Power BI. Includes data clean
 
 This project demonstrates an end-to-end data analytics workflow using Python, MySQL, and Power BI. Through exploratory data analysis, data cleaning, feature engineering, SQL-based business analysis, and dashboard visualization, valuable insights were extracted from the e-commerce dataset. The analysis helped identify top-performing products, customer purchasing patterns, regional sales performance, payment preferences, and yearly sales trends. The interactive Power BI dashboard enables users to explore key business metrics and supports data-driven decision-making.
 
-## Dashboard Preview
-
-### Executive Dashboard
-
-![Dashboard Page 1](dashboard_page1.png)
-
-### Customer & Trend Analysis
-
-![Dashboard Page 2](dashboard_page2.png)
